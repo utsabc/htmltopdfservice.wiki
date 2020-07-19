@@ -25,6 +25,6 @@ _Developed by Utsab Chowdhury, July 2020_
 
 ### Try it out
 
-[https://convamatic.herokuapp.com/swagger-ui.html#](Swagger UI)
+[Swagger](https://convamatic.herokuapp.com/swagger-ui.html#)
 
 > Currently the service is deployed in a free tier dyno of Heroku so it might take some time to startup(1-2mins) once it switches to idle mode. Please be patient
