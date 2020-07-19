@@ -31,7 +31,7 @@ body
 output
 {
   "filename": "filename",
-  "content": "Base64 String"
+  "content": "Base64 string"
 }
 contentType:application/json
 
