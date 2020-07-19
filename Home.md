@@ -6,7 +6,7 @@ _Developed by Utsab Chowdhury, July 2020_
 ***
 
 
-**Convomatic** is an online solution for generating RTF Pdf files using html as input, which uses REST to generate effective results, without any service integration.
+**Convamatic** is an online solution for generating RTF Pdf files using html as input, which uses REST to generate effective results, without any service integration.
 
 
 > Future release features
