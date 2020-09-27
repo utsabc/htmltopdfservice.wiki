@@ -15,6 +15,8 @@ _Developed by Utsab Chowdhury, July 2020_
 > * Other format conversion support (Ex: Microsoft Word doc/Other RTF to PDF/HTML..etc)
 
 
+## New feature updates
+Added UI for generating pdf on the fly using RTF editor (CK editor) users can now add image and generate pdf with the image content in it, the application link listed below. 
 
 > Technologies used
 > * Java 8
@@ -22,9 +24,12 @@ _Developed by Utsab Chowdhury, July 2020_
 > * Maven
 > * Jsoup
 > * Openhtmltopdf
+> * React
+> * Ck editor
 
 ### Try it out
 
+[Application] (https://convamatic.herokuapp.com/)
 [Swagger](https://convamatic.herokuapp.com/swagger-ui.html#)
 
 > Currently the service is deployed in a free tier dyno of Heroku so it might take some time to startup(1-2mins) once it switches to idle mode. Please be patient
