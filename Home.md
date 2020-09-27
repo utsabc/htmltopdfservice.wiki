@@ -25,7 +25,7 @@ Added UI for generating pdf on the fly using RTF editor (CK editor) users can no
 > * Jsoup
 > * Openhtmltopdf
 > * React
-> * Ck editor
+> * Ck editor 5
 
 ### Try it out
 
