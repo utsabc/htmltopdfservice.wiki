@@ -29,7 +29,8 @@ Added UI for generating pdf on the fly using RTF editor (CK editor) users can no
 
 ### Try it out
 
-[Application] (https://convamatic.herokuapp.com/)
+[Application](https://convamatic.herokuapp.com/)
+
 [Swagger](https://convamatic.herokuapp.com/swagger-ui.html#)
 
 > Currently the service is deployed in a free tier dyno of Heroku so it might take some time to startup(1-2mins) once it switches to idle mode. Please be patient
